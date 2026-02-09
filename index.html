@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DarkNetSecure</title>
+    <link rel="stylesheet" type="text/css" href="cyber.css">
+    <link rel="icon" type="image/x" href="https://avatars.githubusercontent.com/u/228750174?v=4">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Funnel+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+
+<style>
+
+    *{
+    margin: 0px;
+    padding: 0px;
+}
+
+ body{
+      background-image: linear-gradient(to right,blue,black);  
+         
+         
+} 
+
+
+
+
+nav{
+    background-color: black;
+    width: 40%;
+    height: 60px;
+    border-radius: 60px;
+    position: relative;
+    top: 30px;
+    box-shadow: 2px 3px 20px 10px red;
+    
+
+}
+
+nav:hover{
+      box-shadow: 2px 3px 20px 10px cyan;
+}
+
+ul{
+    display: flex;
+    color: white;
+    list-style: none;
+    position: relative;
+    left: 95px;
+}
+
+ul li{
+    color: white;
+}
+
+li a{
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    position: relative;
+    top: 20px;
+    font-family: "Funnel Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+
+}
+
+li a:hover{
+    border-radius: 50px;
+    background-image: linear-gradient(to right,blue,black);
+}
+
+.hh{
+    color: white;
+    position: relative;
+    top: 170px;
+    left: 30px;
+     cursor: pointer;
+     color: cyan;
+     text-shadow: 2px 2px 10px red;
+         font-family: "Funnel Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+
+    
+
+}
+
+.h2{
+    color: white;
+    position: relative;
+    top: 170px;
+    left: 30px;
+    font-size: 35px;
+     cursor: pointer;
+     color: cyan;
+     text-shadow: 2px 2px 10px red;
+         font-family: "Funnel Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+
+
+}
+
+.h3{
+    color: white;
+    position: relative;
+    top: 170px;
+    left: 30px;
+    font-size: 35px;
+     cursor: pointer;
+      color: cyan;
+     text-shadow: 2px 2px 10px red;
+         font-family: "Funnel Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+
+
+}
+
+.p1{
+    color: white;
+    font-size: 18px;
+    position: relative;
+    right: 75px;
+    top: 153px;
+    left: 0px;
+    cursor: pointer;
+    color: cyan;
+     text-shadow: 2px 2px 10px red;
+    font-family: "Funnel Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+
+    
+}
+
+.d1{
+    border-radius: 50px;
+    background-image: linear-gradient(to right,red,black);
+    width: 150px;
+    height: 50px;
+    position: relative;
+    top: 140px;
+    left: 50px;
+    cursor: pointer;
+    border: none;
+    box-shadow: 2px 2px 12px 10px black;
+
+    
+}
+
+.l1{
+    color: white;
+    position: relative;
+    top: 15px;
+    left: 35px;
+    text-decoration: none;
+}
+
+.d2{
+    border-radius: 50px;
+    background-color: red;
+    width: 150px;
+    height: 50px;
+    position: relative;
+    top: 90px;
+    left: 320px;
+    cursor: pointer;
+    border: none;
+
+    
+}
+
+
+
+.im1 {
+    border-radius: 30px;
+    position: absolute;
+    top: 195px;
+    width: 430px;
+    height: 260px;
+    left: 770px;
+    box-shadow: 2px 2px 100px 10px black;
+    cursor: pointer;
+    animation: breathing 3s ease-in-out infinite;
+    transition: all 0.3s ease;
+}
+
+@keyframes breathing3D {
+    0% {
+        transform: perspective(500px) translateZ(0) scale(1);
+        box-shadow: 2px 2px 100px 10px black;
+    }
+    50% {
+        transform: perspective(500px) translateZ(20px) scale(1.02);
+        box-shadow: 2px 2px 150px 20px rgba(0, 0, 0, 0.9);
+    }
+    100% {
+        transform: perspective(500px) translateZ(0) scale(1);
+        box-shadow: 2px 2px 100px 10px black;
+    }
+}
+.im1 {
+    animation: breathing3D 4s ease-in-out infinite;
+}
+
+.h4{
+    color: orangered;
+    text-shadow: 2px 2px 10px red;
+    position: relative;
+    top: 185px;
+    font-size: 43px;
+        font-family: "Funnel Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+
+}
+
+.im2 {
+    border-radius: 30px;
+    position: relative;
+    top: 200px;
+    width: 430px;
+    height: 260px;
+    right: 2px;
+    left: 50px;
+    box-shadow: 2px 2px 100px 10px black;
+    cursor: pointer;
+    
+    /* Breathing/Smooth Pulse Animation */
+    animation: breathing 3s ease-in-out infinite;
+    transition: all 0.3s ease;
+}
+
+@keyframes breathing3D {
+    0% {
+        transform: perspective(500px) translateZ(0) scale(1);
+        box-shadow: 2px 2px 100px 10px black;
+    }
+    50% {
+        transform: perspective(500px) translateZ(20px) scale(1.02);
+        box-shadow: 2px 2px 150px 20px rgba(0, 0, 0, 0.9);
+    }
+    100% {
+        transform: perspective(500px) translateZ(0) scale(1);
+        box-shadow: 2px 2px 100px 10px black;
+    }
+
+    }
+.im2 {
+    animation: breathing3D 4s ease-in-out infinite;
+}
+
+.p2{
+    color: cyan;
+    text-shadow: 2px 2px 10px red;
+    font-size: 25px;
+    position: absolute;
+    top: 615px;
+    left: 550px;
+        font-family: "Funnel Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+
+}
+
+.h5{ color: white;
+    position: relative;
+    top: 240px;
+    left: 30px;
+    font-size: 35px;
+     cursor: pointer;
+      color: orangered;
+     text-shadow: 2px 2px 10px red;
+         font-family: "Funnel Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+
+}
+
+.im3 {
+    border-radius: 30px;
+    position: relative;
+    top: 300px;
+    width: 430px;
+    height: 260px;
+    right: 2px;
+    left: 150px;
+    box-shadow: 2px 2px 100px 10px black;
+    cursor: pointer;
+
+    
+    /* Breathing/Smooth Pulse Animation */
+    animation: breathing 3s ease-in-out infinite;
+    transition: all 0.3s ease;
+}
+
+@keyframes breathing3D {
+    0% {
+        transform: perspective(500px) translateZ(0) scale(1);
+        box-shadow: 2px 2px 100px 10px black;
+    }
+    50% {
+        transform: perspective(500px) translateZ(20px) scale(1.02);
+        box-shadow: 2px 2px 150px 20px rgba(0, 0, 0, 0.9);
+    }
+    100% {
+        transform: perspective(500px) translateZ(0) scale(1);
+        box-shadow: 2px 2px 100px 10px black;
+    }
+
+    }
+.im3{
+    animation: breathing3D 4s ease-in-out infinite;
+}
+
+
+.im3:hover{
+    box-shadow: 10px 10px 10px 10px red;
+}
+
+
+
+.im4 {
+    border-radius: 30px;
+    position: relative;
+    top: 300px;
+    width: 430px;
+    height: 260px;
+    right: 2px;
+    left: 230px;
+    box-shadow: 2px 2px 100px 10px black;
+    cursor: pointer;
+    
+    /* Breathing/Smooth Pulse Animation */
+    animation: breathing 3s ease-in-out infinite;
+    transition: all 0.3s ease;
+}
+
+@keyframes breathing3D {
+    0% {
+        transform: perspective(500px) translateZ(0) scale(1);
+        box-shadow: 2px 2px 100px 10px black;
+    }
+    50% {
+        transform: perspective(500px) translateZ(20px) scale(1.02);
+        box-shadow: 2px 2px 150px 20px rgba(0, 0, 0, 0.9);
+    }
+    100% {
+        transform: perspective(500px) translateZ(0) scale(1);
+        box-shadow: 2px 2px 100px 10px black;
+    }
+
+    }
+.im4{
+    animation: breathing3D 4s ease-in-out infinite;
+}
+
+.im5 {
+    border-radius: 30px;
+    position: relative;
+    top: 310px;
+    width: 430px;
+    height: 260px;
+    right: 2px;
+    left: 420px;
+    box-shadow: 2px 2px 100px 10px black;
+    cursor: pointer;
+    
+    /* Breathing/Smooth Pulse Animation */
+    animation: breathing 3s ease-in-out infinite;
+    transition: all 0.3s ease;
+}
+
+@keyframes breathing3D {
+    0% {
+        transform: perspective(500px) translateZ(0) scale(1);
+        box-shadow: 2px 2px 100px 10px black;
+    }
+    50% {
+        transform: perspective(500px) translateZ(20px) scale(1.02);
+        box-shadow: 2px 2px 150px 20px rgba(0, 0, 0, 0.9);
+    }
+    100% {
+        transform: perspective(500px) translateZ(0) scale(1);
+        box-shadow: 2px 2px 100px 10px black;
+    }
+
+    }
+
+.im5{
+    animation: breathing3D 4s ease-in-out infinite;
+
+}
+
+
+
+
+.hacker{
+    color: orangered;
+    text-shadow: 2px 2px 10px red;
+    font-size: 30px;
+    position: relative;
+    top: 310px;
+    left: 250px;
+        font-family: "Funnel Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+
+    
+}
+
+.hacke2{
+    color: orangered;
+    text-shadow: 2px 2px 10px red;
+    font-size: 30px;
+    position: relative;
+    top: 280px;
+    left: 790px;
+   font-family: "Funnel Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+
+    
+}
+
+.hacke3{
+    color: orangered;
+    text-shadow: 2px 2px 10px red;
+    font-size: 30px;
+    position: relative;
+    top: 320px;
+    left: 520px;
+   font-family: "Funnel Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+
+    
+}
+
+.d7{
+    width: 550px;
+    height: 580px;
+    background: transparent;
+    box-shadow: 5px 5px 80px 10px black;
+    position: relative;
+    top: 450px;
+    border-radius: 50px;
+    cursor: pointer;
+
+    transition:
+      transform 0.4s cubic-bezier(.25,.8,.25,1),
+      box-shadow 0.4s ease;
+}
+
+/* mouse jate hi */
+.d7:hover{
+    transform: translateY(-6px) scale(1.01);
+    box-shadow: 0 15px 120px rgba(0,0,0,0.9);
+}
+
+
+.im5 {
+    border-radius: 30px;
+    position: relative;
+    top: 310px;
+    width: 430px;
+    height: 260px;
+    right: 2px;
+    left: 420px;
+    box-shadow: 2px 2px 100px 10px black;
+    cursor: pointer;
+    
+    /* Breathing/Smooth Pulse Animation */
+    animation: breathing 3s ease-in-out infinite;
+    transition: all 0.3s ease;
+}
+
+@keyframes breathing3D {
+    0% {
+        transform: perspective(500px) translateZ(0) scale(1);
+        box-shadow: 2px 2px 100px 10px black;
+    }
+    50% {
+        transform: perspective(500px) translateZ(20px) scale(1.02);
+        box-shadow: 2px 2px 150px 20px rgba(0, 0, 0, 0.9);
+    }
+    100% {
+        transform: perspective(500px) translateZ(0) scale(1);
+        box-shadow: 2px 2px 100px 10px black;
+    }
+
+    }
+
+.im5{
+    animation: breathing3D 4s ease-in-out infinite;
+
+}
+
+
+.dp{
+    width: 150px;
+    border-radius: 100%;
+    position: relative;
+    top: 15px;
+   
+}
+
+.input-box{
+  width: 360px;
+  height: 45px;
+  padding: 2px;
+  border-radius: 50px;
+  background: linear-gradient(120deg, #00f7ff, #0055ff);
+  box-shadow: 0 0 15px rgba(0,255,255,0.6);
+  font-size: 18px;
+  color: black;
+  cursor: pointer;
+  position: relative;
+  top: 40px;
+  transition:
+    transform 0.35s cubic-bezier(.25,.8,.25,1),
+    box-shadow 0.35s ease,
+    background 0.6s ease;
+}
+
+/* hover effect */
+.input-box:hover{
+  transform: translateY(-3px) scale(1.02);
+ 
+ 
+}
+
+/* focus (jab input pe click karo) */
+.input-box:focus-within{
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 0 35px rgba(0,255,255,1);
+}
+
+
+
+
+
+
+.input{
+  width: 360px;
+  height: 45px;
+  padding: 2px;
+  border-radius: 50px;
+  background: linear-gradient(120deg, #00f7ff, #0055ff);
+  box-shadow: 5px 5px 90px 10px black;
+  font-size: 18px;
+  cursor: pointer;
+
+
+  transition:
+    transform 0.35s cubic-bezier(.25,.8,.25,1),
+    box-shadow 0.35s ease,
+    background 0.6s ease;
+}
+
+/* hover pe */
+.input:hover{
+  transform: translateY(-3px) scale(1.02);
+ 
+ 
+}
+
+/* jab input pe click karo */
+.input:focus{
+  outline: none;
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 0 40px rgba(0,255,255,0.9);
+}
+
+
+
+
+.btn{
+    width: 360px;
+    height: 50px;
+    border-radius: 50px;
+    border: none;
+    background-image: linear-gradient(120deg, red, blue);
+    box-shadow: 0 10px 40px rgba(0,0,0,0.6);
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+
+    transition:
+      transform 0.35s cubic-bezier(.25,.8,.25,1),
+      box-shadow 0.35s ease,
+      background 0.6s ease;
+}
+
+.btn:hover{
+    transform: translateY(-4px) scale(1.03);
+    box-shadow: 0 15px 50px rgba(0,0,0,0.8);
+    
+}
+
+.h8{
+    color: orangered;
+    text-shadow: 2px 2px 10px red;
+    font-size: 40px;
+    position: absolute;
+    top: 1700px;
+    left: 585px;
+   font-family: "Funnel Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+
+    
+}
+
+.im0{
+    width: 450px;
+    height: 550px;
+    border-radius: 50px;
+    position: relative;
+    top: 550px;
+    left: 75px;
+}
+
+  
+    /* Breathing/Smooth Pulse Animation */
+    animation: breathing 3s ease-in-out infinite;
+    transition: all 0.3s ease;
+
+
+@keyframes breathing3D {
+    0% {
+        transform: perspective(500px) translateZ(0) scale(1);
+        box-shadow: 2px 2px 100px 10px black;
+    }
+    50% {
+        transform: perspective(500px) translateZ(20px) scale(1.02);
+        box-shadow: 2px 2px 150px 20px rgba(0, 0, 0, 0.9);
+    }
+    100% {
+        transform: perspective(500px) translateZ(0) scale(1);
+        box-shadow: 2px 2px 100px 10px black;
+    }
+
+    }
+
+.im0{
+    animation: breathing3D 4s ease-in-out infinite;
+
+}
+
+
+.para{
+        color: cyan;
+    text-shadow: 2px 2px 10px red;
+    font-size: 28px;
+    position: absolute;
+    top: 2500px;
+    left: 450px;
+ font-family: "Funnel Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+    
+}
+
+
+.par{
+        color: cyan;
+    text-shadow: 2px 2px 10px red;
+    font-size: 28px;
+    position: absolute;
+    top: 2680px;
+    left: 450px;
+ font-family: "Funnel Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+    
+}
+
+.hac{
+        color: orangered;
+    text-shadow: 2px 2px 10px red;
+    font-size: 30px;
+    position: absolute;
+    top: 2910px;
+    left: 610px;
+   font-family: "Funnel Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+.hj{
+    color: orangered;
+    text-shadow: 2px 2px 10px red;
+    font-size: 35px;
+    position: absolute;
+    top: 2450px;
+    left: 755px;
+   font-family: "Funnel Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+</style>
+</head>
+<body>
+    <center>
+    <nav>
+        <ul>
+            <li><a href="#"><b>Home</b></a></li>
+            <li><a href="#"><b>Attacks</b></a></li>
+            <li><a href="#"><b>Login</b></a></li>
+            <li><a href="#"><b>About<b></b></a></li>
+        </ul>
+    </nav>
+    </center>
+    
+        
+        <h1 class="hh">Cyber Security Platform</h1>
+          <h1 class="h2">Secure Your Data From Hackers</h1>
+          <h1 class="h3">Hack the System, Secure the World</h1>
+          <pre class="p1">  
+        We provide information about cyber attacks,vulnerabilities and 
+        protection methods to keep you safe online.</b>
+        </pre>
+   
+
+        <br>
+        <img src="https://media0.giphy.com/media/v1.Y2lkPTZjMDliOTUybGswem9oODB5eW5obW40MTY5NWRqZmNxaWpyaTN3ejBqNGdidnBleSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/077i6AULCXc0FKTj9s/giphy.gif" class="im1">
+        
+       <br>
+      <center>
+       <h1 class="h4">Cyber Attacks</h1>
+       </center>
+       <br>
+       <img src="https://thebulletin.org/wp-content/uploads/2018/05/norse-banks-cyberthreats.gif" class="im2">
+       
+       <pre class="p2">
+<b>Cyber attacks are one of the biggestthreats in the
+digitalworld Protecting data from hackers hackers is
+an important part of cyber security Understanding
+Attacks thefirst step to defense“A cyber attack
+doesn’t just break systems — it breaks trust
+One careless click can expose your entire
+digital life...</b>
+       </pre>
+
+       <br>
+       <center>
+       <h1 class="h5">Types Of Cyber Attacks</h1>
+</center>
+<img src="https://phishgrid.com/wp-content/uploads/sites/4/2023/09/i-thought-i-wouldnt-fall-for-phishing-and-then-i-did-.gif" class="im3">
+
+
+<img src="https://media.vmengine.net/wp-content/uploads/2021/10/20122118/ddos_attack_works.gif" class="im4">
+          
+      <p class="hacker"><b>Phishing Attack</b></p>   
+       <p class="hacke2"><b>DDos Attack</b></p>   
+
+        <img src="https://threatintelligencelab.com/wp-content/uploads/2024/04/exploitation-phase-cyber-attack-cycle.gif" class="im5">
+    
+        <p class="hacke3"><b>Mallware Attack</b></p>  
+        
+        <center>
+        <div class="d7">
+            
+            <img src="https://avatars.githubusercontent.com/u/228750174?v=4" class="dp">
+            <form>
+            
+    <input type="text" placeholder="Enter your email" class="input-box input">
+    <br><br><br><br><br>
+    <input type="password" placeholder="Enter your password" class="input">
+    <br><br><br>
+    <input type="submit" value="Login" class="btn">
+            </form>
+        </div>
+        
+        <h1 class="h8">Login</h1>
+        </center>
+
+             <img src="https://cdn.pixabay.com/photo/2018/04/22/22/57/hacker-3342696_960_720.jpg" class="im0">
+
+             <pre class="para">
+                <b><i>We are a cyber security platform dedicated to
+                spreading awareness about digital threats and onl
+                ine safety. Our mission is to help users understan
+                d cyber attacks, vulnerabilities, and protection
+                techniques in a simple and practical way.</i></b>
+             </pre>
+
+             <br>
+                    <pre class="par">
+                <b><i>
+                We believe that security is not just for experts
+                it is for everyone. From phishing and malware to
+                network attacks and data breaches, we provide
+                educational content that helps you stay safe in
+                the digital world.</i></b>
+             </pre>
+
+             <p class="hac"><b><i>Hack the System, Secure the World.</i></b></p>
+
+             <h1 class="hj">About Us</h1>
+
+        
+   
+ 
+
+    
+</body>
+</html>
